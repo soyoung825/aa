@@ -1,0 +1,15 @@
+{
+  "id": "qoq-med3-multimodal-reasoning",
+  "title": "QoQ-Med3: a multimodal reasoning foundation model for clinical analysis",
+  "authors": ["David Dai", "Jeannie She", "Jiaee Cheong", "Xing Han", "Carl Harris", "Haowen Wei", "Farzan Vahedifard", "Suchi Saria", "Robert Stevens", "Paul Liang"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-02945-3",
+  "abstract": "Multimodal reasoning-based foundation models (MRFMs) hold considerable promise for addressing key challenges in medical practice, yet their readiness for real-world deployment remains insufficiently explored. To bridge this gap, we developed two MRFMs (QoQ-Med3 and QoQ-Med3-MIMIC) and systematically evaluated their (i) generalizability to previously unseen clinical modalities and tasks, (ii) transferability to held-out datasets collected across different clinical sites, and (iii) robustness to real-world challenges like cross-site heterogeneity. Our results demonstrate that these models can learn transferable representations across modalities, tasks, and heterogeneous clinical datasets. QoQ-Med3 achieves an overall balanced accuracy of 71.3% and a F1 of 0.349, superceding all open-source and closed-source models, including GPT-4o, with particularly pronounced gains in understudied modalities such as ultrasound and mammography. The model trained on public clinical data only generalized to both the held-out MIMIC-IV and the private JHU PMAP dataset collected at Johns Hopkins University hospital. In addition, the extrinsic hallucination rates are reduced by 44.4 percent after training. Collectively, our findings highlight both the potential of multimodal reasoning-based clinical foundation models and the critical next steps required to make them robust and reliable for real-world deployment.",
+  "axes": ["기관 간 일반화", "판독문 기반 라벨 활용"],
+  "takeaway": "다중 모달 추론 파운데이션 모델 QoQ-Med3가 공개 데이터로만 학습하고도 MIMIC-IV 및 존스홉킨스 사설 데이터셋에서 일반화되며 환각률을 44.4% 낮췄다.",
+  "relevance": "본 코호트는 5개 기관·9개 장비에서 수집된 흉부 X-ray로 촬영 조건과 판독 이질성이 존재하며, QoQ-Med3가 검증한 held-out 기관 간 전이 및 견고성 평가 틀을 참고해 우리 기관 간 성능 편차를 점검할 근거가 된다.",
+  "caveat": "본 코호트는 단일 모달(흉부 X-ray)이며 초음파·유방촬영 등 QoQ-Med3가 강조한 이해도 낮은 모달리티 데이터가 없어 다중 모달 성능 향상 효과를 직접 검증할 수 없다.",
+  "check": "우리 판독문과 소견 라벨 간 불일치 사례를 뽑아 QoQ-Med3류 모델이 이러한 라벨 잡음이 있는 케이스에서 견고하게 동작하는지 소규모로 테스트해볼 만하다."
+}

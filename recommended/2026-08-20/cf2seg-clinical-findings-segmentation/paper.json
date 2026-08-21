@@ -1,0 +1,15 @@
+{
+  "id": "cf2seg-clinical-findings-segmentation",
+  "title": "Grounding Radiology Report Findings into Medical Image Segmentation",
+  "authors": ["Suyang Xi", "Songtao Hu", "Shansong Wang", "Hong Ding", "Yuheng Li", "Wenfeng He", "Kuo Zhang", "Luke del Balzo", "Chong Zhong", "Mingzhe Hu", "Catherine C. Liu", "Yunhao Liu"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03051-0",
+  "abstract": "Routine radiology practice documents abnormalities primarily in narrative reports rather than pixel-level annotations. However, many clinically important analyses require spatially localized evidence. This mismatch limits the reuse of large-scale image-report archives for spatially resolved quantitative analysis, as heterogeneous clinical findings cannot be directly translated into consistent spatial representations. We therefore present Clinical-Findings-Guided Segmentation (CF2Seg), a chest X-ray segmentation framework that learns spatial representations directly from full radiology findings. We further curate a multi-source benchmark comprising 53,386 examinations, each paired with expert spatial annotations and corresponding reports across diverse thoracic pathologies and institutions. CF2Seg uses a dual-stage text–image fusion strategy in which report findings guide feature formation and are revisited during decoding to improve boundary delineation across scales. On a unified multi-source benchmark, CF2Seg achieves strong overall performance and remains stable under clinically realistic variation, including distribution shift, annotation scarcity, and clinically realistic image and report perturbations. Beyond segmentation accuracy, CF2Seg-derived masks preserve proportional lesion-burden trends with strong agreement to expert annotations, supporting retrospective spatial annotation and quantitative reuse of large-scale clinical image–report archives.",
+  "axes": ["기관 간 일반화", "판독문 기반 라벨 활용"],
+  "takeaway": "판독문 소견 텍스트를 영상과 결합해 학습하는 CF2Seg가 5만 건 이상의 다기관 흉부 X-ray 벤치마크에서 분포 변화와 주석 부족 상황에서도 안정적인 병변 분할 성능을 보였다.",
+  "relevance": "본 코호트는 자유서술 판독문(report_text)과 구조화된 소견 라벨(findings_label)이 함께 존재하고, Infiltration·Atelectasis·Effusion 등 다양한 병변 조합(21건, 16건, 6건 등)이 섞여 있어 CF2Seg가 목표로 하는 '판독문 기반 공간 정보 재활용' 시나리오와 데이터 구조가 유사하다.",
+  "caveat": "본 코호트에는 병변의 픽셀 단위 전문가 분할 주석이 없어 CF2Seg가 보고한 분할 정확도나 병변 부담 추세 재현 여부를 직접 검증할 수 없다.",
+  "check": "우리 판독문 텍스트만으로 소견 라벨과의 일치도를 확인하고, 향후 일부 케이스에 대해 경계 주석을 추가했을 때 CF2Seg류 접근이 적용 가능한지 파일럿해볼 만하다."
+}
