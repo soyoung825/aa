@@ -2,7 +2,7 @@
 
 - Issue: https://github.com/soyoung825/aa/issues/2
 - Paper path: `recommended/2026-08-19/cbec-retrieval-chest-xray-reliability/paper.json`
-- DOI: 확인 필요 (원문 메타데이터 재확인 후 확정)
+- DOI: 미기재(현재 저장소의 추천 산출물 기준); 딥다이브 시작 시 원문 메타데이터 조회로 확정
 - Physician focus: 결절 증례가 적은 코호트에서도 방법이 유지되는지, 특히 거짓음성(놓친 결절) 위험을 어떻게 줄일 수 있는지
 
 ## Proposed presentation
