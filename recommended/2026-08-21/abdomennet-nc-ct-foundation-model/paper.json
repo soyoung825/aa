@@ -1,0 +1,15 @@
+{
+  "id": "abdomennet-nc-ct-foundation-model",
+  "title": "A foundation model for acute abdomen diagnosis stratification and triage on noncontrast computed tomography",
+  "authors": [],
+  "venue": "Nature Communications",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41467-026-76634-w",
+  "abstract": "Accurate and timely diagnosis of acute abdominal emergencies remains challenging. Non-contrast computed tomography (NCCT) is often used as an initial imaging modality because of atypical presentations, contraindications to contrast, or resource constraints. Here we present AbdomenNet, a multi-task AI system built on a self-supervised foundation model that detects 11 acute abdominal conditions and performs three risk-stratification subtasks from NCCT images. AbdomenNet is pre-trained on 103,989 NCCT examinations and fine-tuned on 5816 annotated cases. We assess generalizability in 2528 patients from three independent external cohorts, evaluate radiologist performance in a multi-reader multi-case crossover study, and estimate workflow impact using retrospective reconstruction. In external validation, AbdomenNet achieves a macro-average AUROC of 0.919 for five emergent conditions. AI assistance increases radiologists’ mean AUROC from 0.812 to 0.924 and reduces median reading time by 52.5 seconds per case. Workflow reconstruction indicates that AI-driven prioritization could shorten median report turnaround time by 37 minutes. The authors present AbdomenNet, a foundation model for non-contrast computed tomography. It detects 11 acute abdominal conditions, helps identify high-risk cases, improves radiologist accuracy, and may speed emergency reporting.",
+  "axes": ["기관 간 일반화", "리더 스터디 기반 실효성"],
+  "takeaway": "자기지도 기반 파운데이션 모델 AbdomenNet이 3개 외부 코호트(2528명) 검증에서 급성 복부질환 5종에 대해 AUROC 0.919를 달성했고, 다중 판독자 교차 연구에서 AI 보조가 판독의 평균 AUROC을 0.812에서 0.924로 높이고 판독 시간을 단축시켰다.",
+  "relevance": "영상 모달리티(복부 NCCT vs 흉부 X-ray)는 다르지만, 우리 코호트도 5개 기관·9종 장비에 걸친 다기관 흉부 영상 데이터로 AI 보조 판독 도입 시 기관 간 일반화와 판독 시간 단축 효과를 함께 검증해야 하는 동일한 방법론적 질문(외부 검증 + 리더 스터디)을 공유한다.",
+  "caveat": "해당 연구는 복부 CT 대상이며 흉부 X-ray의 병변 소견(Infiltration, Atelectasis 등)에 대한 성능은 다루지 않으므로, 우리 코호트의 진단 정확도 향상 여부를 직접적으로 뒷받침하지는 않는다.",
+  "check": "우리 데이터에서도 AI 보조 도입 시 다중 판독자 교차 설계로 판독 시간 및 정확도 변화를 측정할 파일럿 리더 스터디를 설계해볼 수 있는지 검토해볼 만하다."
+}

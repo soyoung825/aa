@@ -1,0 +1,15 @@
+{
+  "id": "multicenter-llm-spine-imaging-diagnosis",
+  "title": "Multicenter evaluation of four large language models for automated spine imaging diagnosis",
+  "authors": [],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03133-z",
+  "abstract": "Accurate interpretation of spine imaging is essential for clinical decision-making, yet the diagnostic potential of large language models (LLMs) for radiological report analysis remains inadequately evaluated in terms of sample size, multi-model comparison, reproducibility, and cross-institutional generalisability. Here, we conducted a multicentre cohort study using 20,277 authentic clinical spine radiological reports from three teaching hospitals in China, systematically comparing the diagnostic performance, output consistency, and generalisability of four LLMs—GPT-4o, Claude-4, Qwen-3 Max, and DeepSeek-V3.1—across nine modality–region combinations under two input modes (with-option and without-option). All models showed high overall diagnostic performance, with specificity exceeding 90% and negative predictive value exceeding 96%. Cross-institutional validation demonstrated stable recall generalisability, with recall coefficients of variation ranging from 0.7% to 5.0%. However, performance was uneven across the disease spectrum: for low-prevalence conditions, precision declined by 19–42 percentage points, indicating a persistent long-tail diagnostic deficit. Input mode and prompt formulation also produced model-specific shifts in diagnostic behaviour. These findings suggest that LLMs may support report-based spine imaging diagnosis as clinical assistive tools, but deployment should account for disease prevalence, prompt sensitivity, and the need for domain-specific optimisation.",
+  "axes": ["기관 간 일반화", "저빈도 소견의 성능 저하"],
+  "takeaway": "20,277건의 3개 기관 척추 판독문을 이용한 다기관 비교에서 4종 LLM 모두 전체 진단 특이도는 높았지만, 저빈도 소견에서는 정밀도가 19~42%p까지 떨어지는 롱테일 문제를 보였다.",
+  "relevance": "우리 코호트도 No Finding이 145/272건(53%)으로 압도적이고 Pneumothorax, Fibrosis, Nodule 등은 각 4~7건에 불과한 전형적 저빈도-불균형 분포이며, 5개 기관에 걸쳐 데이터가 수집되어 기관 간 재현성 이슈를 비교 검토하기 좋은 대상이다.",
+  "caveat": "해당 연구는 척추 영상 판독문 텍스트를 입력으로 한 LLM 진단이며 흉부 X-ray 영상 자체를 분석하는 모델이 아니어서, 우리 코호트의 영상 기반 진단 정확도에 대한 직접적 근거는 제공하지 않는다.",
+  "check": "우리 코호트에서 빈도가 낮은 소견들(Pneumothorax, Nodule, Fibrosis 등)에 대해 향후 도입할 모델의 정밀도가 유사하게 저하되는지, 그리고 기관별 재현성(recall 변동계수)이 안정적인지 확인해볼 만하다."
+}
